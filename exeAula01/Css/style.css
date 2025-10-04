@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+body, .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dark-mode-on {
+    background-color: #131313;
+    color: #fff;
+}
+
+.light-mode-on {
+    background-color: #fff;
+    color: #131313;
+}
+
+#btnChangeMode {
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-weight: bold;
+    border: 2px solid #000;
+    transition: all .3s ease-in-out;
+}
+
+#btnChangeMode:hover {
+    background-color: rgb(78, 78, 255);
+    border: 2px solid rgb(78, 78, 255);
+    color: #fff;
+}
+
+
+.container {
+    flex-direction: column;
+    background-color: rgb(241, 241, 241);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 15px;
+}
+
+#btnChangeMode {
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-weight: bold;
+    border: 2px solid #000;
+    transition: all .3s ease-in-out;
+}
+
+#btnChangeMode:hover {
+    background-color: rgb(78, 78, 255);
+    border: 2px solid rgb(78, 78, 255);
+    color: #fff;
+}
+
+
+
